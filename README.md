@@ -120,3 +120,4 @@ See `docs/ARCHITECTURE.md`.
 ## Notes for Real Integrations
 
 Scraping and platform APIs can be restricted by terms of service, authentication, and rate limits. This app uses local mock providers by default but keeps ingestion isolated in `MockCollectorService`, making it straightforward to add approved official APIs later.
+updated by Suniti1017
