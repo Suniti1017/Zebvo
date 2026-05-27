@@ -1,0 +1,15 @@
+# Ignore node modules and build outputs
+**/node_modules
+frontend/dist
+**/target
+.mvn
+**/*.class
+**/*.jar
+
+# Ignore IDE files
+.idea
+.vscode
+.git
+.gitignore
+*.DS_Store
+Thumbs.db
